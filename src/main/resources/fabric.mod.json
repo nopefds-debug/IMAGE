@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "imagemapart",
+  "version": "3.0.0",
+  "name": "Image Mapart",
+  "environment": "client",
+  "entrypoints": { "client": ["imagemapart.ImageMapart"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "fabric-api": "*" }
+}
